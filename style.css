@@ -1,0 +1,31 @@
+/* 
+    STEP 1: style the container 
+    I center everything and give some space from top 
+*/
+.container {
+    text-align: center;
+    margin-top: 60px; /* space from the top of the page */
+}
+
+/*
+    STEP 2: style the color-changing box
+*/
+#color-box {
+    width: 200px;        /* width of the box */
+    height: 200px;       /* height of the box */
+    background-color: lightblue; /* default color */
+    margin: auto;        /* center the box horizontally */
+    margin-bottom: 25px; /* space under the box */
+    border-radius: 15px; /* make corners round */
+    transition: 0.5s;    /* smooth animation when color changes */
+}
+
+/*
+    STEP 3: style the button
+*/
+#change-color-btn {
+    padding: 12px 25px;    /* button size */
+    font-size: 16px;       /* bigger text */
+    cursor: pointer;       /* cursor changes shape */
+    border-radius: 8px;    /* round corners */
+}
